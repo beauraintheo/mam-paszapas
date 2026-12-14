@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 72">
+<defs><g id="foot">
+<path d="M22 18C33 18 37 26 33 33C30 38 29 40 30 47C31 58 16 59 14 48C12 39 5 31 9 24Q12 18 22 18"/>
+<ellipse cx="30" cy="10" rx="5.6" ry="7"/><circle cx="18.8" cy="9" r="4.25"/><circle cx="10.6" cy="12.2" r="3.25"/><circle cx="5" cy="17.3" r="2.85"/><circle cx="3" cy="24" r="2.45"/></g></defs>
+<use href="#foot" fill="#ec644b" transform="translate(0 13) rotate(-17 24 32)"/><use href="#foot" fill="#39a38b" transform="translate(74 -2) scale(-1 1) rotate(-12 24 32)"/></svg>

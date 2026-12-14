@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.openai/
+.env
+.env.*
+node_modules/
+*.log
+*.zip
+*.pdf
+
+archives/

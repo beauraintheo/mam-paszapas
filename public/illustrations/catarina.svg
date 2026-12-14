@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+<title>Catarina Madeira</title>
+<defs><clipPath id="frame"><path d="M236 121C236 188 197 238 125 238 51 238 2 196 2 126 2 54 48 2 120 2S236 56 236 121"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<path fill="#ffb5a2" d="M0 0h240v240H0z"/>
+<path fill="#38272d" d="M35 173C32 130 40 26 112 22Q191 12 197 113 209 193 181 214L55 220Q35 195 35 173"/>
+<path fill="#ea9c76" d="M97 139 144 139 150 184 191 206 138 241 88 230 51 197 92 181Z"/>
+<path fill="#ce785b" d="M95 166Q125 195 148 170L145 145 97 148Z"/>
+<path fill="#cc5845" d="M17 240Q24 197 87 180Q119 232 155 182 216 196 221 240"/>
+<path stroke="#ffdfa3" stroke-width="2" d="M91 180Q120 253 151 179"/>
+<path fill="#ffe3a3" d="m120 213 6 6-6 7-6-7z"/>
+<path fill="#f3a880" d="M65 107C44 90 49 132 67 131M174 109C199 88 191 131 173 132"/>
+<path fill="#f5b88e" d="M63 104Q65 46 123 40C163 35 184 83 173 127 167 152 141 175 120 175 99 175 74 156 68 130Z"/>
+<path fill="#37272e" d="M43 158Q22 52 100 29C144 13 171 31 189 78L178 122Q171 41 146 46C101 48 90 96 52 112Z"/>
+<path fill="#493037" d="M150 35C75-6 9 113 48 195Q55 209 78 215C41 182 56 111 79 90Q120 35 150 35"/>
+<path fill="#39272c" d="M145 35Q184 50 177 135C177 180 173 192 152 214Q209 201 195 106 192 44 145 35Z"/>
+<g stroke="#704437" stroke-linecap="round"><path stroke-width="5" d="M49 159Q38 105 85 57 103 36 129 32M166 51Q189 85 186 134T173 193"/><path stroke-width="2" d="M51 112Q68 63 112 39M57 190Q45 173 49 139M180 64Q200 115 189 167"/></g>
+<path d="M77 95Q87 87 103 93M135 93Q148 87 162 95" stroke="#3b2630" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M79 104Q84 108 88 105 95 101 101 107M139 107Q145 101 152 105 155 108 160 104" stroke="#38232d" stroke-width="2.7" stroke-linecap="round"/>
+<g fill="#30232d"><ellipse cx="93" cy="109" rx="4.3" ry="6"/><ellipse cx="147" cy="109" rx="4.3" ry="6"/></g>
+<path d="M119 113Q111 127 123 125" stroke="#ce7656" stroke-width="2.7" stroke-linecap="round"/>
+<g fill="#f78f7c"><ellipse cx="85" cy="124" rx="11" ry="5.6"/><ellipse cx="155" cy="124" rx="11" ry="5.6"/></g>
+<path d="M102 139Q115 136 120 138Q126 136 139 139Q120 159 102 139" fill="#be5653"/>
+<path d="M105 139Q119 142 136 139Q120 148 105 139" fill="#fff5df"/>
+<path d="M61 130V149M181 130V149" stroke="#ffdb8d" stroke-width="2.8"/>
+<circle cx="61" cy="151" r="4" fill="#ffe5ae"/><circle cx="181" cy="151" r="4" fill="#ffe5ae"/>
+</g></svg>
